@@ -1,0 +1,47 @@
+{
+  "request": {
+    "initial_backlog": 12,
+    "windows": [
+      {
+        "duration_seconds": 30,
+        "arrivals": 3,
+        "service_capacity": 7
+      },
+      {
+        "duration_seconds": 20,
+        "arrivals": 2,
+        "service_capacity": 16
+      },
+      {
+        "duration_seconds": 10,
+        "arrivals": 5,
+        "service_capacity": 2
+      }
+    ]
+  },
+  "result": {
+    "ending_backlog": 3,
+    "peak_backlog": 15,
+    "first_drained_at_seconds": 50,
+    "windows": [
+      {
+        "end_seconds": 30,
+        "served": 7,
+        "unused_capacity": 0,
+        "ending_backlog": 8
+      },
+      {
+        "end_seconds": 50,
+        "served": 10,
+        "unused_capacity": 6,
+        "ending_backlog": 0
+      },
+      {
+        "end_seconds": 60,
+        "served": 2,
+        "unused_capacity": 0,
+        "ending_backlog": 3
+      }
+    ]
+  }
+}
